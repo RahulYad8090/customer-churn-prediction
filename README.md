@@ -4,6 +4,7 @@ Predict which customers are likely to stop using a service (telecom provider) us
 
 ## Project Structure
 
+- `churn_prediction.ipynb`: Complete Jupyter Notebook containing data generation, EDA, preprocessing, and modeling.
 - `generate_data.py`: Programmatically creates a realistic synthetic telecom customer dataset (`customer_churn.csv`).
 - `eda.py`: Performs Exploratory Data Analysis, printing statistics and saving key visualizations to `images/`.
 - `train.py`: Preprocesses features, splits the data, trains Logistic Regression, Random Forest, and XGBoost classifiers, and prints performance metrics.
@@ -45,9 +46,17 @@ python -m venv venv
 pip install -r requirements.txt
 ```
 
-### 3. Run the Pipeline
-Run the scripts sequentially to execute the full pipeline:
+### 3. Run the Pipeline or Notebook
+You can choose to run the interactive Jupyter Notebook or execute the Python scripts sequentially:
 
+#### Option A: Run the Jupyter Notebook
+```bash
+jupyter notebook
+```
+Open `churn_prediction.ipynb` in your browser and execute cells sequentially.
+
+#### Option B: Run the Python Scripts
+Run the scripts in order:
 ```bash
 # 1. Generate the dataset
 python generate_data.py
